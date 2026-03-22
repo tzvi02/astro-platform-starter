@@ -1,0 +1,13 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Statistics from './_components/Statistics.tsx';
+---
+
+<Layout title="App Blocker - Statistics">
+    <div class="mb-10">
+        <a href="/blocker" class="text-sm text-gray-400 hover:text-white">&larr; Back to Dashboard</a>
+        <h1 class="mt-4 mb-4">Focus Statistics</h1>
+        <p class="text-gray-400">Track your blocking activity and focus improvements.</p>
+    </div>
+    <Statistics client:load />
+</Layout>

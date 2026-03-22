@@ -1,0 +1,13 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ScheduleSetup from './_components/ScheduleSetup.tsx';
+---
+
+<Layout title="App Blocker - Schedule">
+    <div class="mb-10">
+        <a href="/blocker" class="text-sm text-gray-400 hover:text-white">&larr; Back to Dashboard</a>
+        <h1 class="mt-4 mb-4">Set Blocking Schedule</h1>
+        <p class="text-gray-400">Configure when to block your selected apps.</p>
+    </div>
+    <ScheduleSetup client:load />
+</Layout>

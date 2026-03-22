@@ -1,0 +1,13 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import AppSelector from './_components/AppSelector.tsx';
+---
+
+<Layout title="App Blocker - Select Apps">
+    <div class="mb-10">
+        <a href="/blocker" class="text-sm text-gray-400 hover:text-white">&larr; Back to Dashboard</a>
+        <h1 class="mt-4 mb-4">Select Apps to Block</h1>
+        <p class="text-gray-400">Choose the apps you want to block during your focus time.</p>
+    </div>
+    <AppSelector client:load />
+</Layout>
