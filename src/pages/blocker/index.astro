@@ -1,0 +1,10 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Dashboard from './_components/Dashboard.tsx';
+---
+
+<Layout title="App Blocker - Dashboard">
+    <h1 class="mb-4">App Blocker</h1>
+    <p class="text-gray-400 mb-10">Block distracting apps on a schedule. Stay focused, stay productive.</p>
+    <Dashboard client:load />
+</Layout>

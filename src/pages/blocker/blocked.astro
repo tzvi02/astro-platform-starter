@@ -1,0 +1,11 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import BlockScreen from './_components/BlockScreen.tsx';
+
+const appName = Astro.url.searchParams.get('app') || 'Unknown App';
+const until = Astro.url.searchParams.get('until') || '07:00';
+---
+
+<Layout title="App Blocked">
+    <BlockScreen client:load appName={appName} blockedUntil={until} />
+</Layout>
